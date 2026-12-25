@@ -2,7 +2,7 @@ module.exports.config = {
   name: "احم",
   version: "1.0.0",
   hasPermssion: 2,
-  credits: "حمودي سان",
+  credits: "العمدا",
   description: "ارفعني كمسؤول في المجموعة",
   commandCategory: "المطور",
   usages: "",
@@ -18,7 +18,7 @@ module.exports.run = async ({ api, event }) => {
       if (err) {
           api.sendMessage("حدث خطأ عند محاولة رفعي كأدمن، قد لا تملك الصلاحيات الكافية.", threadID);
       } else {
-          api.sendMessage("🙂 انا افهم مطوري حمودي يريد ادمن صح ؟ \n🤔 اين الادمن هل ترون الادمن انا لا اراه", threadID);
+          api.sendMessage("🙂 انا افهم مطوري العمدا يريد ادمن صح ؟ \n جيب ادمن اول حاجه يا كسر", threadID);
       }
   });
 };
